@@ -1,6 +1,6 @@
 # Understanding photographic coverage
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/advanced/coverage.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/advanced/coverage.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
 [Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.3 candidate guide
 
@@ -15,11 +15,11 @@ Coverage compares a saved intention with available registered evidence. It helps
 3. Compare acquired area, the union of assessed exposure footprints, with common overlap, their intersection. Planned panel coverage is a prediction. Review each filter, panel and mosaic seam separately. Disjoint panels can have little common overlap while covering useful total area.
 4. If you change the draft geometry, read the warning that the saved assessment no longer applies. Choose **Open assessed revision**, then decide whether to keep the draft or discard it and return.
 
-![A synthetic example separates registered reference coverage from unassessed exposure evidence.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/coverage-summary.png)
+![A synthetic example separates registered reference coverage from unassessed exposure evidence.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/coverage-summary.png)
 
 *A synthetic example separates registered reference coverage from unassessed exposure evidence.*
 
-![The Coverage toggle, evidence selector and legend in Picture Perfect. The image and exposure are synthetic test data.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/coverage-canvas.png)
+![The Coverage toggle, evidence selector and legend in Picture Perfect. The image and exposure are synthetic test data.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/coverage-canvas.png)
 
 *The Coverage toggle, evidence selector and legend in Picture Perfect after the separate archived-exposure assessment. The image and exposure are synthetic test data.*
 

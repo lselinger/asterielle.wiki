@@ -1,8 +1,8 @@
 # Picture Perfect
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/user-guide/picture-perfect.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/user-guide/picture-perfect.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
-[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.3 candidate guide
+[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
 ## What and why
 
@@ -17,16 +17,16 @@ Compose an intended photographic field around a target and save its celestial ce
 5. With a registered image selected, check its filename and choose **Match photo framing** to adopt its measured centre and long-axis orientation. This changes the draft but retains the camera footprint. **Undo** restores the prior composition; the sky viewport may stay where it was. Choose **Find field** to bring the restored field back into view.
 6. To plan this single field, choose **Add to Mission Control** after saving. Review the **Observing plan** and choose **Add unscheduled visit**. Mission Control opens with the visit ready for allocation, or opens the existing visit if that composition is already in the plan. The requested angle does not command physical camera rotation.
 
-![Saved compositions listed in Picture Perfect.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/saved-compositions.png)
+![Saved compositions listed in Picture Perfect.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/saved-compositions.png)
 
 *From Workbench, open Navigate → Picture Perfect and select a saved name to open its latest revision. This isolated demonstration uses a catalogue target.*
 
-![A catalogue canvas with composition controls and panel boundaries. Numbered annotations identify the region, controls and planning action.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/mosaic.png)
+![A catalogue canvas with composition controls and panel boundaries. Numbered annotations identify the region, controls and planning action.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/mosaic.png)
 
 *A catalogue canvas with composition controls and panel boundaries. Numbered annotations identify the region, controls and planning action.*
 
-[Watch a short framing demonstration](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/images/showcase/picture-perfect-framing.gif) or view the [still image](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/images/showcase/picture-perfect-field.webp). It shows the offline catalogue chart in an authenticated Alpha.3 browser session.
+[Watch a short framing demonstration](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/showcase/picture-perfect-framing.gif) or view the [still image](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/showcase/picture-perfect-field.webp). It shows the offline catalogue chart in an authenticated Alpha.3 browser session.
 
 ## What this makes possible
 
-Move a field away from a catalogue centre to frame the photograph you have in mind, then recall that exact intention later. [More on framing](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/picture-perfect.md).
+Move a field away from a catalogue centre to frame the photograph you have in mind, then recall that exact intention later. [More on framing](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/picture-perfect.md).

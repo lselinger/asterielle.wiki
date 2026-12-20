@@ -1,8 +1,8 @@
 # Holodeck
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/user-guide/holodeck.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/user-guide/holodeck.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
-[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.3 candidate guide
+[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
 ## What and why
 
@@ -15,10 +15,10 @@ Holodeck provides virtual equipment and sky conditions for learning workflows wi
 3. Choose **Explore Sky**, search for M31, select the Andromeda Galaxy card and choose **Observe now**. In Observe set **Subexposure → 10 seconds** and **Integration → 1 minute** above **Capture preferences**. Open **Capture preferences** and enable **Keep accepted subframes** to retain individual files. Choose **Image Now**. Watch the simulated session. While imaging, use **Stop Imaging** if needed. The verified example completed with six accepted simulated ten-second exposures, totalling one minute. When the finite goal completes, wait for completion and choose **Stow Simulator** when offered.
 4. Choose **Open Saved Images** and select the session to inspect its simulated results and **Original exposures**. After finishing or stopping and stowing, return to **Observe** and choose **Disconnect** and wait for **Disconnected**. Open the status strip and select **Observatory Mode → Switch to Real observatory** when you are ready to leave Holodeck.
 
-![Observe identifies the completed session and integration as simulated. The displayed stars are synthetic.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/observe-completed.png)
+![Observe identifies the completed session and integration as simulated. The displayed stars are synthetic.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/observe-completed.png)
 
 *Observe identifies the completed session and integration as simulated. The displayed stars are synthetic.*
 
 ## What this makes possible
 
-Try a plan or practice a multi-panel project on a cloudy day. Simulated accepted integration belongs to Holodeck and is not physical evidence. Selecting the Holodeck visual theme alone does not enter Holodeck. [Holodeck reference](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/holodeck.md).
+Try a plan or practice a multi-panel project on a cloudy day. Simulated accepted integration belongs to Holodeck and is not physical evidence. Selecting the Holodeck visual theme alone does not enter Holodeck. [Holodeck reference](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/holodeck.md).

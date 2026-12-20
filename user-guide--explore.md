@@ -1,8 +1,8 @@
 # Exploring the night sky
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/user-guide/explore.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/user-guide/explore.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
-[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.3 candidate guide
+[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
 ## What and why
 
@@ -15,9 +15,9 @@ Explore Sky helps you find a target by name, alias or catalogue designation and 
 3. Review active category or visibility filters if a known target is absent. Select **All targets** to clear narrowing filters while retaining the search text.
 4. Choose **Observe now**, **Add to Plan** or **Frame this field** according to your intention. A target without a photograph can still have an actionable position.
 
-![Application view supporting exploring the night sky](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/convergence-explore-andromeda.webp)
+![Application view supporting exploring the night sky](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/convergence-explore-andromeda.webp)
 
-*An earlier Explore Sky view shows an Andromeda search and target details. Photograph credits appear with the image. See the [image inventory](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/images/README.md) and [Alpha.3 capture notes](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/README.md) for provenance.*
+*An earlier Explore Sky view shows an Andromeda search and target details. Photograph credits appear with the image. See the [image inventory](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/README.md) and [Alpha.3 capture notes](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/README.md) for provenance.*
 
 ## What this makes possible
 

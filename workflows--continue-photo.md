@@ -1,8 +1,8 @@
 # Continuing an existing photograph
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/workflows/continue-photo.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/workflows/continue-photo.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
-[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.3 candidate guide
+[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
 ## What and why
 
@@ -15,11 +15,11 @@ A registered personal FITS photograph can help you return to its measured celest
 3. Choose the registered file under **Saved image**, then choose **Use image**. Check the displayed source and choose **Match photo framing**. Review the centre and angle, enter a name and choose **Save composition**. The heading shows the saved revision.
 4. To keep the image associated with a project, choose **Projects → Create from saved composition**, enter a **Project name**, check **Use the selected Personal FITS photograph as a reference**, and enter positive **Requested minutes** for at least one field/filter row. Choose its **Sub length**, then **Save project**. Selecting a reference alone does not create an objective. The project details show the pinned revision and goals. To return later, choose **Workbench → Navigate → Projects**, select the project and choose **Open framing**.
 
-![Select a registered FITS and choose Use image. This test file is synthetic and is not an astronomical photograph.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/photo-library.png)
+![Select a registered FITS and choose Use image. This test file is synthetic and is not an astronomical photograph.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/photo-library.png)
 
 *Select a registered FITS and choose Use image. This test file is synthetic and is not an astronomical photograph.*
 
-![A synthetic WCS test image under the registered canvas. Its coverage and appearance are examples, not real-sky evidence.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/coverage-canvas.png)
+![A synthetic WCS test image under the registered canvas. Its coverage and appearance are examples, not real-sky evidence.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/coverage-canvas.png)
 
 *A synthetic WCS test image under the registered canvas. Its coverage and appearance are examples, not real-sky evidence.*
 

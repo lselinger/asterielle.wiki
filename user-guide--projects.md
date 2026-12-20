@@ -1,8 +1,8 @@
 # Photographic Projects
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/user-guide/projects.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/user-guide/projects.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
-[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.3 candidate guide
+[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
 ## What and why
 
@@ -16,10 +16,10 @@ A project keeps a photographic objective and its pinned composition available ac
 4. In Holodeck expand the acquisition visits for the intended panel, select the linked visit and choose **Observe visit in Holodeck**. In Observe, choose **Connect Simulator** if needed and wait for **Simulator connected**. Entering Holodeck alone does not connect it. Check the composition, panel and revision, then choose **Image Now**. After completion, choose **Workbench → Navigate → Projects**, select the project and choose **Refresh progress**. Use **Open framing** to recall the pinned geometry and **Observing sessions** to inspect the evidence.
 5. To use changed geometry, save a new revision of the same composition, open it and choose **Projects**, select the project and choose **Adopt the open revision**. In **Adopt saved revision**, enter positive **Requested minutes** for at least one field/filter objective, choose its **Sub length**, then choose **Save project**. The project details identify the new composition revision and objectives. Existing history remains pinned to its earlier revision and new objectives start with zero credit.
 
-![A Holodeck project continuation review. Choose objectives and add visits for scheduling.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/continue.png)
+![A Holodeck project continuation review. Choose objectives and add visits for scheduling.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/continue.png)
 
 *A Holodeck project continuation review. Choose objectives and add visits for scheduling.*
 
 ## What this makes possible
 
-Separate panel and filter goals make a multi-night intention easier to resume. Holodeck progress is simulated and kept separate from physical evidence. In this candidate only eligible, explicitly linked and finalized Holodeck receipts contribute simulated goal progress. Scheduled wall time and accepted exposure time are distinct from finalized project credit. Historical physical imports add zero goal credit. Physical project acquisition and credit remain unqualified.
+Separate panel and filter goals make a multi-night intention easier to resume. Holodeck progress is simulated and kept separate from physical evidence. Eligible, explicitly linked and finalized Holodeck receipts contribute simulated goal progress. Physical credit requires separately verified original exposure timing, filter and field evidence. Scheduled wall time and accepted exposure time are distinct from finalized project credit. Historical physical imports add zero goal credit. Physical project acquisition and credit remain unqualified.

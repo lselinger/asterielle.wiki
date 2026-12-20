@@ -1,6 +1,6 @@
 # When things go wrong
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/troubleshooting/recovery.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/troubleshooting/recovery.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
 [Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.3 candidate guide
 
@@ -14,9 +14,9 @@ Keep the current draft, observing evidence and equipment state visible while you
 2. If a newer revision is confirmed, open it or save your draft as a copy. Do not discard the draft until you have checked the result.
 3. If a photograph or assessment is unavailable, select an accessible registered reference or the catalogue chart. A changed geometry draft can make a saved assessment inapplicable; use **Open assessed revision** to return.
 4. If telescope status or motion is uncertain, stop the operation, wait for a trustworthy readback and use the offered recovery actions. Inspect the equipment and clearance before further commands. Preserve completed files and session records.
-5. If a browser on a new address shows an empty plan, open the previous browser address and recover using the documented export or backup process. [Upgrade and rollback](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/open-skies.md#back-up-and-restore-the-planner-workspace).
+5. If a browser on a new address shows an empty plan, open the previous browser address and recover using the documented export or backup process. [Upgrade and rollback](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/open-skies.md#back-up-and-restore-the-planner-workspace).
 
-![The browser connection was unavailable when Save was attempted in a disposable demonstration. The notice says the outcome could not be confirmed and the draft is still present.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/save-uncertain.png)
+![The browser connection was unavailable when Save was attempted in a disposable demonstration. The notice says the outcome could not be confirmed and the draft is still present.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/save-uncertain.png)
 
 *The browser connection was unavailable when Save was attempted in a disposable demonstration. The notice says the outcome could not be confirmed and the draft is still present.*
 

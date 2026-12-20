@@ -1,10 +1,10 @@
 # Documentation lifecycle and Wiki publication
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/reference/documentation-process.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/reference/documentation-process.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
 [Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home)
 
-The versioned application repository is authoritative. The Wiki is a derivative of an approved release snapshot and must not become a second editing location. The Alpha.3 guides remain a review candidate until technical, scientific and observer reviews are recorded.
+The versioned application repository is authoritative. The Wiki is a derivative of an approved release snapshot and must not become a second editing location. Review the documentation against the intended release and record technical, scientific and observer acceptance before publication.
 
 ## Change and review
 

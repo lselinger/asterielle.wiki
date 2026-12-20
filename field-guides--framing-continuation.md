@@ -1,6 +1,6 @@
 # Field card · framing and continuation
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/field-guides/framing-continuation.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/field-guides/framing-continuation.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
 [Outdoor field qualification](https://github.com/lselinger/asterielle/wiki/field-guides--index)
 

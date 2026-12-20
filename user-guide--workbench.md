@@ -1,8 +1,8 @@
 # Your personal Workbench
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/user-guide/workbench.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/user-guide/workbench.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
-[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.3 candidate guide
+[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
 ## What and why
 
@@ -14,16 +14,35 @@ Workbench brings the instruments you need for monitoring and interaction togethe
 2. Drag an instrument by its dotted title handle to move it, or drag its interior-facing corner to resize it. Use **Min** or **Maximize** in the panel’s lower border as needed. Reload to return to the saved layout.
 3. In **Photographic Project**, select an active project and use **Project details**, **Continue project** or **Open framing**. A separately linked active session is identified without silently changing your selected project.
 4. In **Tonight’s plan**, inspect the composition, panel and revision alongside accepted frames and integration. The glowing marker requires verified session association. Internal field identifiers are available in Observe under **Technical diagnostics**.
-5. After configuring private network access, open the observatory address on your phone and sign in. Choose **Navigate → Pocket Observatory** where offered, or open the Pocket address described in [Private network access](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/lan-access.md). The phone view identifies the current operating mode and session. Choose **Night Vision** when appropriate.
+5. After configuring private network access, open the observatory address on your phone and sign in. Choose **Navigate → Pocket Observatory** where offered, or open the Pocket address described in [Private network access](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/lan-access.md). The phone view identifies the current operating mode and session. Choose **Night Vision** when appropriate.
 
-![Workbench showing its project selector and synthetic image](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/workbench.png)
+![Workbench showing its project selector and synthetic image](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/workbench.png)
 
 *Workbench in Holodeck, with a synthetic image and project selector.*
 
-![Pocket in a phone-width Holodeck session. The image and device readings are simulated.](https://github.com/lselinger/asterielle/raw/78ce8f077f83b654161a728961b381a618ea43da/docs/images/knowledge-base/pocket.png)
+![Pocket in a phone-width Holodeck session. The image and device readings are simulated.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/pocket.png)
 
 *Pocket in a phone-width Holodeck session. The image and device readings are simulated.*
 
+![Pocket showing a controlled physical-mode MAGIC fixture held for evidence review](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/showcase/alpha4-pocket-held.png)
+
+*Pocket displays a controlled physical-mode evidence fixture. No telescope was operated for this screenshot.*
+
 ## What this makes possible
 
-A wider instrument can put a project photograph beside its progress while keeping the plan close at hand. [Workbench reference](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/workbench.md) covers other instruments.
+A wider instrument can put a project photograph beside its progress while keeping the plan close at hand. [Workbench reference](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/workbench.md) covers other instruments.
+
+
+## View more than one photograph
+
+In **Workbench**, choose the **+ Image viewer** control in **Your instruments** to add another Picture Frame. Use each frame's **Picture Frame controls → Image source** to choose a saved photograph or **Follow Observe**. Each frame keeps its own source and viewing settings. In a detached Picture Frame, the same **Image source** control lets you change that window's photograph.
+
+## Finish a completed photograph
+
+In **Sessions & Images**, choose a completed Asterielle stack in **Image Library** and select **Finish photograph**. In a detached Picture Frame, open **Picture Frame controls → Finish photograph**. Wait for the finish preview. **Compare original** shows the saved presentation. **Show finish** returns to your current adjustments.
+
+Start with background and contrast. Use warmth and saturation to adjust the presentation colour, and use highlight restraint or a small amount of noise reduction where helpful. **Star reduction** starts at **Original**. Move it to the right to reduce the prominence of fitted stellar profiles. The first adjustment estimates the stellar profiles and may take longer on slower hardware. The status beneath the controls reports when the finish is ready. Move the slider back to **Original** to restore the stars while keeping your other finishing adjustments. Clear **Crop to supported edges** to see the full grid with low-support pixels masked.
+
+Choose **Export finished JPEG** after the preview updates. It renders at the selected crop's native resolution and carries the algorithm versions, applied stellar strength, finishing parameters and source identity in its image comment. Picture Frame pan, zoom and rotation are viewing controls. **Reset finish** restores the saved rendering. The FITS and original exposures are separate downloads.
+
+Preparation and export may take longer than the preview. Finish is available for completed local Asterielle RGB integrations with a supported contribution map. Finish can pause while observing is active. Preview settings are local to the open image and are recorded in the exported derivative.

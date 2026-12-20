@@ -1,14 +1,14 @@
 # Field card · prepare and observe
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/field-guides/prepare-observe.md) at `78ce8f077f83b654161a728961b381a618ea43da`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/field-guides/prepare-observe.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
 
 [Outdoor field qualification](https://github.com/lselinger/asterielle/wiki/field-guides--index)
 
-**Purpose.** Establish a safe, traceable real-sky session. This is an outstanding qualification activity, not a claim of completed Alpha.3 outdoor acceptance.
+**Purpose.** Establish a safe, traceable real-sky session. This is an outstanding qualification activity, not a claim of completed Alpha.4 outdoor acceptance.
 
 **Before dark**
 
-1. For the supported S30 Pro onboard Alpaca path, enable its service as described in [Independent observing](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/independent-observing.md#first-connection). In Real observatory choose **Find my telescope**, verify the matching Equipment and connect. Confirm authorization, identity, power, ownership and idle readbacks. Set the actual site, time zone and clock, not a virtual site.
+1. For the supported S30 Pro onboard Alpaca path, enable its service as described in [Independent observing](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/independent-observing.md#first-connection). In Real observatory choose **Find my telescope**, verify the matching Equipment and connect. Confirm authorization, identity, power, ownership and idle readbacks. Set the actual site, time zone and clock, not a virtual site.
 2. Outdoors in Alt/Az, level the base and face it north. Verify the Sun is clear, the arm and entire motion path have clearance and the starting pose is known. Close competing controllers. Check storage, stop and recovery paths, and attend the equipment throughout.
 3. Record the candidate, hardware and driver versions, observing mode and starting conditions. Use supported manufacturer setup. EQ target imaging and real-sky continuation remain unqualified.
 
@@ -16,7 +16,7 @@
 
 1. Select a visible target after checking darkness, obstructions and clearance. Confirm the reported mode and site. In Observe, confirm **The telescope is outdoors, level, facing north and clear to move at this location.** **Point at target** and **Image Now** remain disabled until this confirmation is provided. Start only the authorized operation and watch the actual equipment.
 2. Record actual behaviour, reported status and any warnings. Preserve original frames, logs and session records. Do not equate a request or acknowledgement with successful pointing, focus or exposure.
-3. Stop on unexpected movement, warnings, loss of ownership or ambiguous completion. Do not blindly retry. Wait for the equipment to stop and follow [guarded recovery instructions](https://github.com/lselinger/asterielle/blob/78ce8f077f83b654161a728961b381a618ea43da/docs/independent-observing.md#first-connection) or obtain physical assistance.
+3. Stop on unexpected movement, warnings, loss of ownership or ambiguous completion. Do not blindly retry. Wait for the equipment to stop and follow [guarded recovery instructions](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/independent-observing.md#first-connection) or obtain physical assistance.
 
 **Finish**
 
