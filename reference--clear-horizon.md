@@ -1,6 +1,6 @@
 # Clear Horizon
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/reference/clear-horizon.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/reference/clear-horizon.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 Clear Horizon records which parts of the local sky an observer has measured as clear or obstructed. Mission Control combines this evidence with the calculated target path, selected directions, minimum altitude and astronomical darkness. A building can block a tall band. A branch can block a higher band while leaving a measured opening underneath.
 
@@ -57,6 +57,6 @@ Mission Control uses the current authoritative survey revision for visibility ca
 
 Future planners can consume the revision and scope from `/api/obstruction-survey/v1` and supply them to the existing observing-window calculation. The read-only dome review at `/api/obstruction-survey/v1/dome` returns time-scoped angular cells and solid-angle statistics for that revision. It carries no hardware or weather authority. Use the resulting opportunity intervals together with the existing project objectives. Recheck revisions before handing off a proposal. An environmental interval does not provide pointing, weather, mechanical or execution authorization.
 
-![Sky Dome with no survey coverage](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/showcase/alpha4-sky-dome.png)
+![Sky Dome with no survey coverage](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/showcase/alpha4-sky-dome.png)
 
 *An isolated browser fixture with no saved survey. Unknown sky remains unknown.*

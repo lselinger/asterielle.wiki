@@ -1,6 +1,6 @@
 # Importing historical exposures
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/workflows/import-exposures.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/workflows/import-exposures.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 [Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
@@ -10,16 +10,16 @@ Review existing FITS exposure evidence for a physical photographic project while
 
 ## How
 
-1. Start with a physical project and an operator-configured archive. In Workbench choose **Navigate → Projects**, select the project name and choose **Import historical exposures**. Choose the pinned field or panel and filter objective, then a registered archive. If none is available, an operator must configure one first. See [archive prerequisites](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/picture-perfect.md#review-historical-exposures). Keep the archive ID stable and retain the original session, frame journal and checksums where available. Storage policy alone does not register an archive.
+1. Start with a physical project and an operator-configured archive. In Workbench choose **Navigate → Projects**, select the project name and choose **Import historical exposures**. Choose the pinned field or panel and filter objective, then a registered archive. If none is available, an operator must configure one first. See [archive prerequisites](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/picture-perfect.md#review-historical-exposures). Keep the archive ID stable and retain the original session, frame journal and checksums where available. Storage policy alone does not register an archive.
 2. Use **Select whole archive**, **Select all on this page** or individual selections. Use **Select none** to clear the selection. Choose **Inspect selected FITS** and allow inspection to finish.
 3. Review proposed attribution, duplicates, exclusions and uncertainties. Open the technical evidence disclosure when you need its details. Unknown actual duration remains unknown. Duplicate samples add no second exposure. Disputed attribution or incompatible evidence needs review against the objective, original files and receipts. Conflicting receipts may suspend previously eligible exposure totals and coverage when the review is confirmed. Check the evidence before confirming.
 4. Choose **Save reviewed evidence** only after review. The **Archive review saved** screen reports the number of new sample identities and goal credit added. Choose **Back to project** to return. Reopen an interrupted review if necessary. Keep archive identity and supporting session records available.
 
-![Choose an objective, registered archive and selection. The files in this example are synthetic test data.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/history-select.png)
+![Choose an objective, registered archive and selection. The files in this example are synthetic test data.](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/history-select.png)
 
 *Choose an objective, registered archive and selection. The files in this example are synthetic test data.*
 
-![Review the requested duration, unknown actual duration and attribution before saving. This is a synthetic test case.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/history-review.png)
+![Review the requested duration, unknown actual duration and attribution before saving. This is a synthetic test case.](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/history-review.png)
 
 *Review the requested duration, unknown actual duration and attribution before saving. This is a synthetic test case.*
 

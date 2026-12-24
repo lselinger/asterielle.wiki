@@ -1,6 +1,6 @@
 # WISH
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/reference/wish.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/reference/wish.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 WISH stands for Weather-informed Intelligent Sky Harvesting. It helps you decide which photographic intentions to bring into Mission Control. Keep a simple target on the list for several nights, or follow individual goals from a project with saved framing.
 

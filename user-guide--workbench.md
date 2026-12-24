@@ -1,8 +1,8 @@
 # Your personal Workbench
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/user-guide/workbench.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/user-guide/workbench.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
-[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
+[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 workflow with unreleased photographic controls identified below
 
 ## What and why
 
@@ -14,23 +14,23 @@ Workbench brings the instruments you need for monitoring and interaction togethe
 2. Drag an instrument by its dotted title handle to move it, or drag its interior-facing corner to resize it. Use **Min** or **Maximize** in the panel’s lower border as needed. Reload to return to the saved layout.
 3. In **Photographic Project**, select an active project and use **Project details**, **Continue project** or **Open framing**. A separately linked active session is identified without silently changing your selected project.
 4. In **Tonight’s plan**, inspect the composition, panel and revision alongside accepted frames and integration. The glowing marker requires verified session association. Internal field identifiers are available in Observe under **Technical diagnostics**.
-5. After configuring private network access, open the observatory address on your phone and sign in. Choose **Navigate → Pocket Observatory** where offered, or open the Pocket address described in [Private network access](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/lan-access.md). The phone view identifies the current operating mode and session. Choose **Night Vision** when appropriate.
+5. After configuring private network access, open the observatory address on your phone and sign in. Choose **Navigate → Pocket Observatory** where offered, or open the Pocket address described in [Private network access](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/lan-access.md). The phone view identifies the current operating mode and session. Choose **Night Vision** when appropriate.
 
-![Workbench showing its project selector and synthetic image](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/workbench.png)
+![Workbench showing its project selector and synthetic image](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/workbench.png)
 
 *Workbench in Holodeck, with a synthetic image and project selector.*
 
-![Pocket in a phone-width Holodeck session. The image and device readings are simulated.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/pocket.png)
+![Pocket in a phone-width Holodeck session. The image and device readings are simulated.](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/pocket.png)
 
 *Pocket in a phone-width Holodeck session. The image and device readings are simulated.*
 
-![Pocket showing a controlled physical-mode MAGIC fixture held for evidence review](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/showcase/alpha4-pocket-held.png)
+![Pocket showing a controlled physical-mode MAGIC fixture held for evidence review](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/showcase/alpha4-pocket-held.png)
 
 *Pocket displays a controlled physical-mode evidence fixture. No telescope was operated for this screenshot.*
 
 ## What this makes possible
 
-A wider instrument can put a project photograph beside its progress while keeping the plan close at hand. [Workbench reference](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/workbench.md) covers other instruments.
+A wider instrument can put a project photograph beside its progress while keeping the plan close at hand. [Workbench reference](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/workbench.md) covers other instruments.
 
 
 ## View more than one photograph
@@ -41,8 +41,24 @@ In **Workbench**, choose the **+ Image viewer** control in **Your instruments** 
 
 In **Sessions & Images**, choose a completed Asterielle stack in **Image Library** and select **Finish photograph**. In a detached Picture Frame, open **Picture Frame controls → Finish photograph**. Wait for the finish preview. **Compare original** shows the saved presentation. **Show finish** returns to your current adjustments.
 
-Start with background and contrast. Use warmth and saturation to adjust the presentation colour, and use highlight restraint or a small amount of noise reduction where helpful. **Star reduction** starts at **Original**. Move it to the right to reduce the prominence of fitted stellar profiles. The first adjustment estimates the stellar profiles and may take longer on slower hardware. The status beneath the controls reports when the finish is ready. Move the slider back to **Original** to restore the stars while keeping your other finishing adjustments. Clear **Crop to supported edges** to see the full grid with low-support pixels masked.
+Use background, contrast, warmth, saturation, highlight restraint and noise reduction to refine the result. Colour in the preview is a photographic interpretation. **Star reduction** starts at **Original**. Move it to the right to reduce the prominence of fitted stellar profiles. The first adjustment estimates the stellar profiles and may take longer on slower hardware. The status beneath the controls reports when the finish is ready. Move the slider back to **Original** to restore the stars while keeping your other finishing adjustments. Clear **Crop to supported edges** to see the full grid with low-support pixels masked.
 
-Choose **Export finished JPEG** after the preview updates. It renders at the selected crop's native resolution and carries the algorithm versions, applied stellar strength, finishing parameters and source identity in its image comment. Picture Frame pan, zoom and rotation are viewing controls. **Reset finish** restores the saved rendering. The FITS and original exposures are separate downloads.
+**Unreleased development build.** **Finishing style → Automatic** uses a soft photographic stretch, highlight restraint and local chroma noise treatment. **Finishing style → Classic (Alpha.4)** opens the earlier rendering on the same saved stack. Alpha.4 uses that earlier rendering and has no finishing-style selector. When supported sky samples agree on a broad tilt, Automatic applies bounded **Gradient correction**. The status reports when a correction is applied. Set it to zero to keep the measured background variation in the presentation.
+
+![Photographic finishing controls on an archived Wizard Nebula integration](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/showcase/develop-wizard-finish.png)
+
+*Unreleased development interface showing the 40-minute Wizard reference from genuine archived exposures integrated through Recorded Sky.*
+
+In the unreleased development build, **Palette → Natural** keeps the automatic colours. With a saved integration recorded using the LP dual-band filter, **HOO-inspired** maps red-rich and cool-rich structures to red and cyan. **Artistic SHO-inspired** maps the same two RGB estimates to gold, turquoise and blue. These are photographic interpretations of overlapping RGB response. The camera recorded no separate sulphur channel. Broadband data keeps Natural, and the status tells you when there is too little colour evidence to apply an artistic palette. Use **Cool emphasis** to vary the balance and **Star reduction** to draw attention away from stars.
+
+Choose **Export finished JPEG** after the preview updates. It renders at the selected crop's native resolution and carries the algorithm versions, applied stellar strength, finishing parameters and source identity in its image comment. In the unreleased development build, the comment also records gradient evidence and the applied palette when applicable. Picture Frame pan, zoom and rotation are viewing controls. **Reset finish** restores the saved rendering. The FITS and original exposures are separate downloads.
 
 Preparation and export may take longer than the preview. Finish is available for completed local Asterielle RGB integrations with a supported contribution map. Finish can pause while observing is active. Preview settings are local to the open image and are recorded in the exported derivative.
+
+## Photographic Integrity Charter
+
+Asterielle's astrophotography processing is permanently non-generative and evidence-preserving. Original exposures, including rejected frames, remain available. Processing uses deterministic, documented and reproducible operations traceable to measured pixels or calibration inputs.
+
+Measured, interpolated, corrected, calibrated and integrated values have distinct provenance. Asterielle prohibits generative reconstruction, hallucinated detail and unverified sensor assumptions. Synthetic fixtures are labelled tests, never evidence of the sky. Operations that might suppress real signal use conservative defaults.
+
+Photographic finishing produces a separate presentation from the scientific integration. Artistic palettes interpret recorded RGB signal and do not establish independently measured emission channels. See [Projects](https://github.com/lselinger/asterielle/wiki/user-guide--projects) for the distinction between nominal and verified integration.

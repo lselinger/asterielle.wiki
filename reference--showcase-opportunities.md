@@ -1,10 +1,10 @@
 # Showcase opportunities
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/reference/showcase-opportunities.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/reference/showcase-opportunities.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 [Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home)
 
-The later Operation Showcase can draw on approved gallery media and on the Alpha.3 knowledge-base captures. The captures in this documentation show actual application states. Holodeck frames and synthetic FITS test images are not photographic sky evidence. See the [image provenance inventory](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/README.md) and [existing image credits](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/README.md) before reuse.
+The later Operation Showcase can draw on approved gallery media and on the Alpha.3 knowledge-base captures. The captures in this documentation show actual application states. Holodeck frames and synthetic FITS test images are not photographic sky evidence. See the [image provenance inventory](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/README.md) and [existing image credits](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/README.md) before reuse.
 
 | Opportunity | Suggested genuine demonstration | Evidence to retain |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Filesystem lifecycle for contributors
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/reference/filesystem-lifecycle.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/reference/filesystem-lifecycle.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 Asterielle distributes immutable portable releases and keeps observer state in configured profile directories. Before adding a writer, document its owner, resolved root, artifact identity, lifetime, peak disk and memory requirements, publication point and recovery behaviour. Include the following checks with the change.
 

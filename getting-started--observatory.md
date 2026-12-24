@@ -1,6 +1,6 @@
 # Understanding your observatory
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/getting-started/observatory.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/getting-started/observatory.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 [Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
@@ -15,7 +15,7 @@ Your observatory identity describes your installation. Observing sites supply th
 3. Check **Capture & storage** for where observations will be kept and whether enough space is available.
 4. Choose **Mission Control** to open the Planning Desk. Check the selected observing site, minimum altitude and horizon before interpreting opportunities. Confirm your computer clock and the actual site before physical observing.
 
-![The observing-site form in the accepted application. Supply and confirm your own site.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/sites.png)
+![The observing-site form in the accepted application. Supply and confirm your own site.](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/sites.png)
 
 *The observing-site form in the accepted application. Supply and confirm your own site.*
 

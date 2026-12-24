@@ -1,6 +1,6 @@
 # Mission Control
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/user-guide/mission-control.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/user-guide/mission-control.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 [Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
@@ -15,7 +15,7 @@ Plan observing visits against target visibility and the time available at your s
 3. Choose **SMART Optimize**. In the proposal compare the current draft with the SMART result, including changes and shortfalls. **Apply Optimization** appears when SMART produces an applicable proposal. Choose it if suitable, or **Cancel** to keep the draft.
 4. Choose **Save schedule** and look for the saved confirmation. If needed, undo an applied proposal before saving. In Holodeck, open the intended visit and choose **Observe visit in Holodeck** to review it. If disconnected, choose **Connect Simulator** and wait for **Simulator connected** before explicitly choosing **Image Now**. Entering Holodeck does not connect the simulator automatically. Saving a plan does not start an acquisition. Supervised physical MAGIC is implemented and remains subject to outdoor qualification. Physical project credit requires independently verified exposure evidence.
 
-![A Holodeck planning proposal. The numbered annotations identify the comparison, trajectory and Apply action. Allocated wall time is not accepted integration.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/smart.png)
+![A Holodeck planning proposal. The numbered annotations identify the comparison, trajectory and Apply action. Allocated wall time is not accepted integration.](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/smart.png)
 
 *A Holodeck planning proposal. The numbered annotations identify the comparison, trajectory and Apply action. Allocated wall time is not accepted integration.*
 
@@ -27,4 +27,4 @@ Use **Plan controls → Night Choreographer** to coordinate multiple wishes acro
 
 ## What this makes possible
 
-A three-target Holodeck rehearsal allocated 90 minutes of wall time to three visits. Those allocations were opportunities, not 90 minutes of accepted photographic integration. [SMART details](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/smart-optimize.md).
+A three-target Holodeck rehearsal allocated 90 minutes of wall time to three visits. Those allocations were opportunities, not 90 minutes of accepted photographic integration. [SMART details](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/smart-optimize.md).

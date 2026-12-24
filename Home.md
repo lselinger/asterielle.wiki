@@ -1,8 +1,8 @@
 # Asterielle Knowledge Base
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/index.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/index.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
-**Asterielle v0.1.0-alpha.4 — Intelligent Observing** · Qualified application baseline `b03b4a6240a7f1f4e43243af730e3aa433f74099`.
+The published release is **v0.1.0-alpha.4 — Intelligent Observing**. This development branch also describes unreleased corrections. Check the labels in each guide when using the published release.
 
 Start with a first virtual night, then follow the paths that suit your own observing.
 
@@ -28,7 +28,7 @@ Start with a first virtual night, then follow the paths that suit your own obser
 ## Your observatory
 
 - [Your personal Workbench and Photon Finish](https://github.com/lselinger/asterielle/wiki/user-guide--workbench)
-- [Terrestrial and Wide Angle controls](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/user-guide.md#terrestrial-viewing)
+- [Terrestrial and Wide Angle controls](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/user-guide.md#terrestrial-viewing)
 - [Run a reviewed observing programme with MAGIC](https://github.com/lselinger/asterielle/wiki/reference--magic)
 - [Observatory administration](https://github.com/lselinger/asterielle/wiki/user-guide--administration)
 - [When things go wrong](https://github.com/lselinger/asterielle/wiki/troubleshooting--recovery)
@@ -37,7 +37,8 @@ Start with a first virtual night, then follow the paths that suit your own obser
 - [Synthetic examples awaiting genuine evidence](https://github.com/lselinger/asterielle/wiki/reference--synthetic-examples)
 - [Outdoor field qualification](https://github.com/lselinger/asterielle/wiki/field-guides--index) · [First Light field playbook](https://github.com/lselinger/asterielle/wiki/field-guides--first-light)
 - [Alpha.4 release notes](https://github.com/lselinger/asterielle/wiki/alpha-4-release)
+- [Draft Alpha.5 release notes](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/reference/alpha-5-release.md)
 
 The guide text and images can be read offline with the repository or source archive. External resources and optional sky surveys need a connection. The [documentation lifecycle](https://github.com/lselinger/asterielle/wiki/reference--documentation-process) defines review and controlled Wiki publication.
 
-These guides describe the Alpha.4 release. Outdoor astronomical qualification remains outstanding. Holodeck is simulated. Recorded Sky replays archived exposures. Physical acquisition and project credit require their own evidence.
+Outdoor astronomical qualification remains outstanding. Holodeck is simulated. Recorded Sky replays archived exposures. Physical acquisition and project credit require their own evidence. [Published Alpha.4 release notes](https://github.com/lselinger/asterielle/wiki/alpha-4-release) describe the released build. The development guides for [offline pointing](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/offline-pointing.md), [Projects](https://github.com/lselinger/asterielle/wiki/user-guide--projects), [Night Choreographer](https://github.com/lselinger/asterielle/wiki/reference--night-choreographer) and [Photon Finish](https://github.com/lselinger/asterielle/wiki/user-guide--workbench) identify subsequent changes.

@@ -1,6 +1,6 @@
 # Asterielle v0.1.0-alpha.4 — Intelligent Observing
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/alpha-4-release.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/alpha-4-release.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 **Unpack. Launch. Observe.**
 
@@ -15,14 +15,14 @@ Alpha.4 brings photographic intentions, observing conditions and reviewed progra
 
 ## Upgrade from Alpha.3
 
-The Alpha.3 and Alpha.4 catalogues are byte-identical. Stop the previous installation, back up the profile and browser workspace, and launch from a separate extraction using the same profile, listener and browser address. Existing historical receipts remain valid. See [upgrade and rollback](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/open-skies.md#acquisition-centres-and-upgrade-behavior).
+The Alpha.3 and Alpha.4 catalogues are byte-identical. Stop the previous installation, back up the profile and browser workspace, and launch from a separate extraction using the same profile, listener and browser address. Existing historical receipts remain valid. See [upgrade and rollback](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/open-skies.md#acquisition-centres-and-upgrade-behavior).
 
 ## Photographs and observatory
 
-Independent Picture Frames, Photon Finish, image comparison, reversible adjustments and native-resolution JPEG export make completed integrations easier to review. Originals, linear FITS and support evidence remain separate. See [Workbench and finishing](https://github.com/lselinger/asterielle/wiki/user-guide--workbench) and [genuine Recorded Sky results](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/gallery.md#photographs-finished-in-asterielle).
+Independent Picture Frames, Photon Finish, image comparison, reversible adjustments and native-resolution JPEG export make completed integrations easier to review. Originals, linear FITS and support evidence remain separate. See [Workbench and finishing](https://github.com/lselinger/asterielle/wiki/user-guide--workbench) and [genuine Recorded Sky results](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/gallery.md#photographs-finished-in-asterielle).
 
 Storage shows available capacity and estimated finalization needs. Terrestrial imaging and Wide Angle surveys expose supported camera and environmental tools. Survey geometry and uncertainty remain distinct from mechanical clearance, weather and physical safety. The [First Light playbook](https://github.com/lselinger/asterielle/wiki/field-guides--first-light) starts with supervised manual observing and preserves outstanding outdoor gates.
 
-The portable SMART worker bundles QuickJS under the MIT licence, with the applicable Unicode notice. The distribution contains both notices and source identification. [Build and dependency details](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/portable-release-build.md).
+The portable SMART worker bundles QuickJS under the MIT licence, with the applicable Unicode notice. The distribution contains both notices and source identification. [Build and dependency details](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/portable-release-build.md).
 
-Created and maintained by Lonny Selinger. Asterielle is licensed under [GPL-3.0-or-later](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/LICENSE). [Notices](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/NOTICE.md) identify third-party terms.
+Created and maintained by Lonny Selinger. Asterielle is licensed under [GPL-3.0-or-later](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/LICENSE). [Notices](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/NOTICE.md) identify third-party terms.

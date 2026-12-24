@@ -1,6 +1,6 @@
 # Your first night with Asterielle
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/getting-started/first-night.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/getting-started/first-night.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 [Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
@@ -10,14 +10,14 @@ Make a first simulated observation and learn where the results go. Holodeck is a
 
 ## How
 
-1. Extract the appropriate portable archive and run `./launch` from its folder. For installation details and checksum verification, see [Start Asterielle in Quick Start](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/quick-start.md#start-asterielle). Open the address printed by the launcher.
+1. Extract the appropriate portable archive and run `./launch` from its folder. For installation details and checksum verification, see [Start Asterielle in Quick Start](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/quick-start.md#start-asterielle). Open the address printed by the launcher.
 2. In Workbench choose **Navigate → Settings → Observatory identity**. Enter an observatory name and choose **Continue to observing site**. Enter the site name, latitude and longitude in signed decimal degrees, with west and south negative. Enter and confirm the IANA time zone, such as America/Regina. Choose **Review site and default → Save local settings**. The first save records the name and site together.
 3. In Settings choose **Capture & storage**, choose your storage preferences and select **Save storage → Check capacity** if you change them. Open **Appearance** to choose a theme.
 4. Choose **Observe**, open the status strip, choose **Observatory Mode → Enter Holodeck**, then **Virtual sky and equipment**. Choose Saskatchewan prairie, UTC 2026-12-17 03:30 and Clear sky, then **Apply virtual conditions**. Open the status strip if needed, choose **Connect Simulator** and wait for **Simulator connected**. The Holodeck theme alone does not change operating mode.
 5. Choose **Explore Sky**, search for M31, select the Andromeda Galaxy card and choose **Observe now**. In **Capture preferences**, enable **Keep accepted subframes** if you want individual files. Choose a 10-second subexposure, a one-minute integration goal and **Image Now**.
 6. Follow simulated progress in Observe or Workbench. While imaging, **Stop Imaging** ends the session. For a finite goal, wait for completion and choose **Stow Simulator** when offered. Choose **Open Saved Images**, select the session in the image library, then open **Original exposures**. These session FITS files are separate from the Saved captures counter. After finishing or stopping and stowing, return to **Observe** and choose **Disconnect**. Open the status strip and select **Observatory Mode → Switch to Real observatory** when you are ready to leave Holodeck.
 
-![The actual Holodeck session reports simulated integration after an explicit start.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/observe-completed.png)
+![The actual Holodeck session reports simulated integration after an explicit start.](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/observe-completed.png)
 
 *The actual Holodeck session reports simulated integration after an explicit start.*
 

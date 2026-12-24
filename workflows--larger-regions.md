@@ -1,6 +1,6 @@
 # Photographing larger regions
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/workflows/larger-regions.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/workflows/larger-regions.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 [Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
 
@@ -16,11 +16,11 @@ A mosaic divides an intended region into individual camera panels that can be re
 4. Set each selected panel’s integration goal. **Filter for selected visits** and **Exposure for selected visits** apply to all selected visits. Choose **Add selected panels** to send visits to Mission Control, then refine individual visit settings in the Planning Desk. Adding a panel again creates another visit.
 5. The Planning Desk opens with the selected panels listed as unscheduled visits. For manual allocation, expand the panel’s acquisition visits, choose **Allocate**, then in the acquisition window editor enter **Start · elapsed min from availability** and **Block wall time (min)**. Choose **Apply block edit**, resolve any feedback, and choose **Close**. Alternatively, choose **SMART Optimize** and review the proposal. **Apply Optimization** appears when an applicable proposal is available. Choose it if suitable. Choose **Save schedule** and look for the saved confirmation. In Holodeck, select an individual visit and choose **Observe visit in Holodeck** to review it before starting. Physical panel acquisition and transitions remain subject to qualification.
 
-![The saved composition list in Picture Perfect.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/saved-compositions.png)
+![The saved composition list in Picture Perfect.](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/saved-compositions.png)
 
 *Choose the composition name to open its latest revision before selecting Mosaic.*
 
-![A two-panel example in the accepted framing workspace. The outlined footprints are predicted geometry.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/mosaic.png)
+![A two-panel example in the accepted framing workspace. The outlined footprints are predicted geometry.](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/mosaic.png)
 
 *A two-panel example in the accepted framing workspace. The outlined footprints are predicted geometry.*
 

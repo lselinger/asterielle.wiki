@@ -1,8 +1,8 @@
 # Photographic Projects
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/user-guide/projects.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/user-guide/projects.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
-[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 guide
+[Knowledge Base](https://github.com/lselinger/asterielle/wiki/Home) · Alpha.4 workflow with unreleased development additions identified below
 
 ## What and why
 
@@ -16,10 +16,20 @@ A project keeps a photographic objective and its pinned composition available ac
 4. In Holodeck expand the acquisition visits for the intended panel, select the linked visit and choose **Observe visit in Holodeck**. In Observe, choose **Connect Simulator** if needed and wait for **Simulator connected**. Entering Holodeck alone does not connect it. Check the composition, panel and revision, then choose **Image Now**. After completion, choose **Workbench → Navigate → Projects**, select the project and choose **Refresh progress**. Use **Open framing** to recall the pinned geometry and **Observing sessions** to inspect the evidence.
 5. To use changed geometry, save a new revision of the same composition, open it and choose **Projects**, select the project and choose **Adopt the open revision**. In **Adopt saved revision**, enter positive **Requested minutes** for at least one field/filter objective, choose its **Sub length**, then choose **Save project**. The project details identify the new composition revision and objectives. Existing history remains pinned to its earlier revision and new objectives start with zero credit.
 
-![A Holodeck project continuation review. Choose objectives and add visits for scheduling.](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/knowledge-base/continue.png)
+![A Holodeck project continuation review. Choose objectives and add visits for scheduling.](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/knowledge-base/continue.png)
 
 *A Holodeck project continuation review. Choose objectives and add visits for scheduling.*
 
 ## What this makes possible
 
 Separate panel and filter goals make a multi-night intention easier to resume. Holodeck progress is simulated and kept separate from physical evidence. Eligible, explicitly linked and finalized Holodeck receipts contribute simulated goal progress. Physical credit requires separately verified original exposure timing, filter and field evidence. Scheduled wall time and accepted exposure time are distinct from finalized project credit. Historical physical imports add zero goal credit. Physical project acquisition and credit remain unqualified.
+
+### Physical integration in manual planning
+
+**Unreleased development build.** The nominal project estimate and its reviewed planning handoff were added after Alpha.4.
+
+Projects shows nominal accepted integration alongside device-verified integration. Nominal time uses the requested durations of unique accepted originals from a finalized visit with matching field, panel and filter evidence. In **Continue project**, choose **Use nominal estimate** to prefill a request for the remaining time, or leave the objective out of this plan when nominal time meets it. Review the whole-minute request and add the selected visits before using SMART.
+
+Projects can report eligible nominal progress from a finalized visit even when MAGIC holds for missing timing. Use **Refresh progress** to recheck retained evidence. The server checks the receipts for every goal that used an estimate, including goals left out. If it finds a changed balance during a save or a retry, reopen **Continue project** and review the current estimate. If it cannot finish checking the receipts, retry with the observation storage available or review a request using the verified balance. Any visits already saved stay in the plan. Review them in Mission Control before adding more.
+
+MAGIC and automatic continuation still require verified evidence. Missing device exposure duration or start time supplies zero verified project credit. Previously saved visits without sufficient retained attribution evidence may have no nominal project progress. Observe and Sessions & Images show nominal time for identifiable accepted Camera 0 originals in the session, including sessions without a project.

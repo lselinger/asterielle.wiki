@@ -1,6 +1,6 @@
 # Weather outlook
 
-> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/101016f881bcc9aaef7ca6e310c850949588bc72/docs/reference/weather-intelligence.md) at `101016f881bcc9aaef7ca6e310c850949588bc72`.
+> Derived from the [canonical source](https://github.com/lselinger/asterielle/blob/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/reference/weather-intelligence.md) at `bb50bafd57edeae7ac7e9c573ebc300a82df295b`.
 
 Weather outlook estimates where atmospheric conditions may leave useful photographic time. It combines with Mission Control's calculated darkness, target altitude and Clear Horizon clearance. Keep the telescope's own safety checks and the actual conditions at the site in view.
 
@@ -44,6 +44,6 @@ Pulse shows a compact categorical outlook for the configured real observatory si
 
 The look-ahead slider selects an hour ahead of the current time. Each position uses the existing hourly suitability interval without interpolating between forecasts. **Now** returns to the current time. Unavailable, stale or conflicting forecasts remain labelled and do not receive a favourable needle position. Forecast suitability does not establish physical conditions or authorize acquisition. Holodeck does not display a real-site forecast as simulated weather.
 
-![Pulse forecast gauge in a phone-width browser](https://github.com/lselinger/asterielle/raw/101016f881bcc9aaef7ca6e310c850949588bc72/docs/images/showcase/alpha4-pulse.png)
+![Pulse forecast gauge in a phone-width browser](https://github.com/lselinger/asterielle/raw/bb50bafd57edeae7ac7e9c573ebc300a82df295b/docs/images/showcase/alpha4-pulse.png)
 
 *Pulse with a synthetic weather fixture. The gauge is an outlook, not a physical safety check.*
